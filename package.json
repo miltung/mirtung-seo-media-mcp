@@ -1,6 +1,7 @@
 {
   "name": "mirtung-seo-media-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mcpName": "io.github.miltung/mirtung-seo-media-mcp",
   "type": "module",
   "description": "5-in-1 MCP Server for SEO, AI Search (GEO/llms.txt), Google News URL Decoding, Podcast Host Emails & B2B Email Verification — powered by Mirtung Labs Apify Actors.",
   "main": "src/index.js",

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.miltung/mirtung-seo-media-mcp",
+  "title": "Mirtung SEO, Media & PR Outreach MCP",
+  "description": "5-in-1 MCP for podcast host emails, Google News decoder, SEO/AI GEO audits, keywords & email check.",
+  "repository": {
+    "url": "https://github.com/miltung/mirtung-seo-media-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mirtung-seo-media-mcp",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Your Apify API token (free $5/mo credit at console.apify.com/account/integrations).",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
