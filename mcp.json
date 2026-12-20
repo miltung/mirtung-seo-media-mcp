@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mirtung-seo-media": {
+      "command": "npx",
+      "args": ["-y", "mirtung-seo-media-mcp"],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_API_TOKEN"
+      }
+    }
+  }
+}
