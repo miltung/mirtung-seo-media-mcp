@@ -1,6 +1,8 @@
 # Mirtung Labs SEO, Media, News & PR Outreach MCP Server
 
 [![mirtung-seo-media-mcp MCP server - quality and maintenance score on Glama](https://glama.ai/mcp/servers/miltung/mirtung-seo-media-mcp/badges/score.svg)](https://glama.ai/mcp/servers/miltung/mirtung-seo-media-mcp) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/miltung/mirtung-seo-media-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-miltung-mirtung-seo-media-mcp-19a692c1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-miltung-mirtung-seo-media-mcp-19a692c1)
+
 
 **5-in-1 Model Context Protocol (MCP) server** giving Claude Desktop, Cursor, Windsurf, and AI marketing agents instant, structured access to **5 ultra-lightweight (256MB) SEO, AI Search (GEO), Google News, Podcast Host Email & B2B Email Verification engines** powered by [Mirtung Labs on Apify](https://apify.com/mirtung).
 
